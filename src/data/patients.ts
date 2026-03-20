@@ -1,0 +1,48 @@
+import type { Patient } from "../types";
+
+export const patients: Patient[] = [
+  {
+    id: "PT-1001",
+    name: "Rahul Mehta",
+    age: 52,
+    gender: "Male",
+    condition: "Cardiac arrhythmia",
+    doctor: "Dr. Iyer",
+    room: "A-204",
+    status: "Critical",
+    admittedOn: "2026-03-10",
+  },
+  {
+    id: "PT-1002",
+    name: "Ananya Das",
+    age: 34,
+    gender: "Female",
+    condition: "Type 2 diabetes",
+    doctor: "Dr. Sharma",
+    room: "B-110",
+    status: "Stable",
+    admittedOn: "2026-03-04",
+  },
+  {
+    id: "PT-1003",
+    name: "Samuel Roy",
+    age: 61,
+    gender: "Male",
+    condition: "Post-surgery recovery",
+    doctor: "Dr. Nair",
+    room: "C-019",
+    status: "Stable",
+    admittedOn: "2026-03-14",
+  },
+  {
+    id: "PT-1004",
+    name: "Sara Khan",
+    age: 27,
+    gender: "Female",
+    condition: "Respiratory infection",
+    doctor: "Dr. Verma",
+    room: "B-203",
+    status: "Discharged",
+    admittedOn: "2026-02-28",
+  },
+];
